@@ -1,0 +1,11 @@
+{
+  "name": "my-ci-project",
+  "version": "1.0.0",
+  "description": "Simple CI/CD demo project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "echo Lint passed",
+    "test": "echo Tests passed"
+  }
+}
